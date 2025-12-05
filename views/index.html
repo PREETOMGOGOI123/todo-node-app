@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="color-scheme" content="dark">
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    >    <title>Todo App</title>
+
+    <style>
+        .top-space {
+            margin-top: 4rem; /* Increase or decrease as you like */
+        }
+    </style>
+
+</head>
+<body>
+<main class="container top-space">
+    <h1>Todo App</h1>
+
+    <form action="/add_todo" method="POST">
+        <fieldset >
+            <label for="todo"><small>Enter the task to be done</small></label>
+            <input id="todo"
+                   type="text"
+                   name="todo"
+                   placeholder="Enter Todo"
+                   required>
+
+            </fieldset>
+        <button type="submit" >Submit</button>
+    </form>
+</main>
+</body>
+</html>
